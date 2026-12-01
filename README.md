@@ -12,7 +12,7 @@ To create a discord webhook follow the below instructions:
 3. Webooks
 4. New Webhook
 5. Change Name to anything you desire and set channel to where you want spots to output
-6. Copy the URL to set `HAMALERT_WEBHOOK_URL` variable in the `Dockerfile`
+6. Copy the URL to set `DISCORD_WEBHOOK_URL` variable in the `Dockerfile`
 
 ## Build Image
 To build the Docker image and get the app up and running, first edit the 3 environment varbaibles in the `Dockerfile` to match your hamalert credentials and your discord webhook integration.
@@ -34,7 +34,7 @@ services:
     environment:
       - HAMALERT_USERNAME=N0CALL
       - HAMALERT_PASSWORD=S53CRET
-      - HAMALERT_WEBHOOK_URL=DS3ORD
+      - DISCORD_WEBHOOK_URL=DS3ORD
       - DAPNET_ENABLE=0
       - DAPNET_USER=PA6ER
       - DAPNET_PASSWORD=CY4HER
